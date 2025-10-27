@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "v1jTmURGWr4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sixia\\OneDrive\\Bureau\\CoursSupDeVinci\\CoursSupDeVinci\\CoursSupDeVinci.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sixia\\.nuget\\packages\\system.data.datasetextensions\\4.6.0-preview3.19128.7\\system.data.datasetextensions.4.6.0-preview3.19128.7.nupkg.sha512"
+  ],
+  "logs": []
+}
